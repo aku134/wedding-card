@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1086" height="1448" viewBox="0 0 1086 1448">
+<defs>
+ <linearGradient id="wall" x2="1" y2="0"><stop stop-color="#d9a565"/><stop offset=".48" stop-color="#f4cf91"/><stop offset="1" stop-color="#d9a064"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#ffecad"/><stop offset=".35" stop-color="#e9b54c"/><stop offset=".7" stop-color="#ad681f"/><stop offset="1" stop-color="#f4ce70"/></linearGradient>
+ <linearGradient id="base" x2="0" y2="1"><stop stop-color="#ffe0a0"/><stop offset=".45" stop-color="#ad6c27"/><stop offset=".65" stop-color="#f1c272"/><stop offset="1" stop-color="#88501f"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#fff5cb" stop-opacity=".8"/><stop offset="1" stop-color="#ffe6a6" stop-opacity="0"/></radialGradient>
+</defs>
+<!-- Cover the embedded sofa within its alcove, then draw a golden Ganesh idol. -->
+<path d="M489 801 Q541 795 596 801 L596 859 L489 859Z" fill="url(#wall)"/>
+<path d="M489 852H596V860H489Z" fill="#c39660"/>
+<ellipse cx="543" cy="856" rx="55" ry="5" fill="#70441f" opacity=".35"/>
+<ellipse cx="543" cy="805" rx="53" ry="59" fill="url(#halo)"/>
+<g stroke="#96591f" stroke-width=".9" stroke-linejoin="round">
+<!-- Lotus pedestal -->
+<path d="M493 847Q543 839 593 847L589 860H497Z" fill="url(#base)"/>
+<path d="M500 849H586M498 857H588" stroke="#ffe2a0"/>
+<!-- Four arms and blessing hands -->
+<path d="M526 803Q511 795 508 784Q504 778 501 784Q498 800 518 818M559 803Q574 797 577 784Q580 778 584 784Q587 803 565 818" fill="url(#gold)" stroke-width="5"/>
+<path d="M507 787L504 775M577 787L582 775" stroke="#e8bc55" stroke-width="2"/>
+<path d="M500 776Q503 766 507 776L503 781Z" fill="url(#gold)"/>
+<ellipse cx="582" cy="774" rx="4" ry="5" fill="url(#gold)"/>
+<!-- Crossed legs and rounded torso -->
+<path d="M529 823Q510 817 502 836Q502 845 526 845H559Q581 846 583 838Q579 820 560 823Z" fill="url(#gold)"/>
+<path d="M528 801Q541 794 558 803Q571 815 563 833Q543 847 523 834Q516 817 528 801Z" fill="url(#gold)"/>
+<path d="M527 823Q542 832 560 823M514 837Q525 831 538 840M549 840Q565 831 576 837" fill="none" stroke="#ffe1a0" stroke-width="1.6"/>
+<!-- Lower hands, one raised in blessing, one holding modak -->
+<path d="M523 810Q516 810 512 820L507 816L504 811Q500 809 500 814L500 823Q507 834 516 829L526 821" fill="url(#gold)"/>
+<path d="M562 811Q571 811 572 822L579 823Q585 825 580 830Q567 836 558 821" fill="url(#gold)"/>
+<path d="M575 824L578 817L581 824Z" fill="#ffe3a0"/>
+<path d="M503 815V821M506 816V822" stroke-width=".6"/>
+<!-- Broad elephant ears -->
+<path d="M534 779Q516 767 515 785Q514 800 532 803Z" fill="url(#gold)"/>
+<path d="M550 779Q569 767 571 785Q572 799 555 804Z" fill="url(#gold)"/>
+<path d="M529 782Q518 776 520 789L528 797M557 782Q568 777 566 790L559 797" fill="none" stroke="#f6d58b" stroke-width="2"/>
+<!-- Elephant head and curling trunk -->
+<path d="M530 777Q541 768 555 778Q561 786 556 798Q550 804 552 812Q560 817 558 822Q553 828 544 822Q538 819 540 808L533 799Q526 790 530 777Z" fill="url(#gold)"/>
+<path d="M534 795L530 804Q536 802 538 798M553 797L558 803L556 795" fill="#fff0c4" stroke-width=".5"/>
+<path d="M533 788L537 789M549 789L553 787" stroke="#50331b" stroke-width="1.4"/>
+<path d="M542 781V788" stroke="#b53727" stroke-width="1.6"/>
+<!-- Ornate crown -->
+<path d="M528 779L530 768L535 771L542 757L549 771L554 767L558 778Z" fill="url(#gold)"/>
+<path d="M530 775Q543 771 556 775" fill="none" stroke="#ffe8a8" stroke-width="2"/>
+<circle cx="542" cy="757" r="2.5" fill="#f7d379"/><circle cx="542" cy="772" r="2" fill="#a42e27"/>
+<!-- Necklace, sacred thread and anklets -->
+<path d="M529 805Q530 820 541 824M555 806Q559 816 552 822" fill="none" stroke="#ffe6a3" stroke-width="2"/>
+<path d="M555 805L531 832" stroke="#fff0bb" stroke-width="1.2"/>
+<circle cx="542" cy="831" r="2" fill="#a43729"/>
+<path d="M506 840L517 842M569 842L578 840" stroke="#fff0bd" stroke-width="2"/>
+</g></svg>
